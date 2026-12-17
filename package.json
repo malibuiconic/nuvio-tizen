@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "packageType": "app",
   "appName": "Nuvio",
-  "appPath": "web/index.html?proxy=http%3A%2F%2F192.168.0.241%3A8099",
+  "appPath": "web/index.html?proxy=http%3A%2F%2F192.168.0.16%3A8099",
   "evaluateScriptOnDocumentStart": false,
   "keys": [
     "MediaPlay",
