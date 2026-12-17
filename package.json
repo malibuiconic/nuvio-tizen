@@ -1,0 +1,18 @@
+{
+  "name": "@malibuiconic/nuvio-tizen",
+  "version": "0.1.0",
+  "packageType": "app",
+  "appName": "Nuvio",
+  "appPath": "web/index.html?proxy=http%3A%2F%2F192.168.0.241%3A8099",
+  "evaluateScriptOnDocumentStart": false,
+  "keys": [
+    "MediaPlay",
+    "MediaPause",
+    "MediaPlayPause"
+  ],
+  "description": "Nuvio (Stremio-addon client) on Tizen: the original web app with a Tizen host that plays through <video> and a LAN proxy.",
+  "license": "GPL-3.0-only",
+  "repository": {
+    "url": "https://github.com/malibuiconic/nuvio-tizen"
+  }
+}
